@@ -1,0 +1,33 @@
+# Python cache i compiled fajlovi
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualno okruženje
+venv/
+env/
+.venv/
+
+# Config fajlovi sa osetljivim podacima
+.env_postgres
+*.env
+
+# IDE i editor fajlovi
+.vscode/
+.idea/
+
+# Baza podataka (ako koristiš SQLite lokalno)
+*.db
+*.sqlite3
+
+# Log fajlovi
+*.log
+
+# Mac/Linux specifično
+.DS_Store
+
+populate.py
+test_db.py
+test_squlite_db.py
+setup_db.py
